@@ -6,11 +6,12 @@ Setup:
 
 --------------------
 WebApp:
+
 0. Located in ~/Web
 1. UI seems to turn on automatically?
 2. ~/Start_Projects.sh - starts up tomcat and the java app
 3. Probably should update.
---- Run ~/Start_Projects.sh in home directory.
+--- Run `~/Start_Projects.sh` in home directory.
 
 
 --------------------
@@ -45,10 +46,11 @@ Scripts:
 
 ---------------------
 Alias's:
-alias ark-create='~/Scripts/ArkScripts/arkCreateMap.sh'
+```alias ark-create='~/Scripts/ArkScripts/arkCreateMap.sh'
 alias ark-start='~/Scripts/ArkScripts/arkStartup.sh'
 alias ark-stop='~/Scripts/ArkScripts/arkStop.sh'
 alias ark-update='~/Scripts/ArkScripts/arkUpdate.sh'
+```
 
 ---------------------
 WebApp Project Links
@@ -57,6 +59,7 @@ https://github.com/Pikachar2/ServerController-UI
 
 --------------------
 Steam Ids:
+```
 Ark ID: 346110
 Ark Server ID: 376030
 S+ ModID: 731604991
@@ -74,7 +77,7 @@ Better Dinos: 1565015734
 The Hunted: 2112724006
 
 JP's ArkNav GPS: 1251586701
-
+```
 
 Game.ini changes
 NPCReplacements=(FromClassName="Ichthyornis_Character_BP_C",ToClassName="RockGolem_Character_BP_C")

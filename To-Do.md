@@ -1,3 +1,5 @@
+Fix Create Session button
+
 Create automatic backup function
 -- makes a copy of maps and stores them by date into backup location
 

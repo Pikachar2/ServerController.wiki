@@ -1,1 +1,3 @@
-TODO: POPULATE THIS
+mvn package
+
+copy servercontroller-test.jar into /Web directory

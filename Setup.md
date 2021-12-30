@@ -10,8 +10,8 @@ Configure .bash_profile
 Setup static IP address:
 currently 26
 
-Use steamCMD to install Ark.
-https://ark.fandom.com/wiki/Dedicated_server_setup
+Use steamCMD to install Ark.<br>
+https://ark.fandom.com/wiki/Dedicated_server_setup <br>
 https://developer.valvesoftware.com/wiki/SteamCMD#Automating_SteamCMD
 
 Setup directory for saved games.

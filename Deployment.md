@@ -1,4 +1,5 @@
+```
 mvn clean
 mvn package
-
-copy servercontroller-test.jar into /Web directory
+```
+Copy servercontroller-test.jar from /repo/ServerController/target into /Web directory on server.
